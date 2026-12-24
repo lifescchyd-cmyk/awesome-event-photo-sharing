@@ -1,0 +1,6 @@
+Party ID,Guest Name,Side / Group,Email or Phone,Rehearsal Dinner,Ceremony & Reception,After-Party,RSVP Status,Meal Choice,Dietary Notes,Table,Album Link Sent,Thank-You Sent
+P01,Alex Rivera,Partner A - Family,alex@example.com,Yes,Yes,Yes,Confirmed,Herb Chicken,None,Table 1,No,No
+P01,Sam Rivera,Partner A - Family,,Yes,Yes,Yes,Confirmed,Roasted Vegetables,Vegetarian,Table 1,No,No
+P02,Jordan Lee,Partner B - Friends,jordan@example.com,No,Yes,Yes,Confirmed,Salmon,Gluten-free,Table 4,No,No
+P02,Taylor Kim,Partner B - Friends,,No,Yes,Yes,Pending,,,Table 4,No,No
+P03,Morgan Patel,Work / Colleagues,morgan@example.com,No,Yes,No,Confirmed,Herb Chicken,Nut allergy,Table 7,No,No
