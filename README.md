@@ -109,6 +109,7 @@ No-sign-up web utilities and open tools that pair well with event photo collecti
 - [Canva](https://www.canva.com/) — Drag-and-drop design templates for wedding welcome signs, table cards, and seating charts.
 - [Coolors](https://coolors.co/) — Fast color palette generator for coordinating signage and decor palettes.
 - [QiFi](https://qifi.org/) ([GitHub](https://github.com/evgeni/qifi)) — Pure client-side open-source Wi-Fi QR code generator so venue guests in low-signal halls can connect quickly.
+- [MyWiFiQR](https://mywifiqr.com/wifi-qr-code-generator/) — Hosts can make a guest Wi-Fi sign in the browser for free without an account. Guests scan to join before sharing photos. The printed code contains the password, so use a guest network and replace the sign when the password changes.
 - [QRCode Monkey](https://www.qrcode-monkey.com/) — Free custom static QR code generator with SVG/PDF vector export.
 - [SYNC Printable QR Card Studio](https://sync.camera/print/) — Client-side generator for print-ready PDF tent cards, mini cards, posters, and 9:16 story graphics (A4 / US Letter).
 - [Wedding Alcohol Calculator](https://sync.camera/tools/wedding-alcohol-calculator) — Estimate wine, beer, and liquor quantities from guest count, duration, and drink split.
